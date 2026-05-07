@@ -1,0 +1,24 @@
+# Documentation files (keep only README if needed)
+GITHUB-DEPLOYMENT-GUIDE.md
+HERO-CLEANUP-SUMMARY.md
+PROCESS-SECTION-FIX.md
+REFINEMENT-SUMMARY.md
+UPGRADE-SUMMARY.md
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.bak
+*~
