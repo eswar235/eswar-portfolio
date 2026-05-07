@@ -1,9 +1,8 @@
-# Documentation files (keep only README if needed)
-GITHUB-DEPLOYMENT-GUIDE.md
-HERO-CLEANUP-SUMMARY.md
-PROCESS-SECTION-FIX.md
-REFINEMENT-SUMMARY.md
-UPGRADE-SUMMARY.md
+# Guide and documentation files
+*.md
+!README.md
+*.txt
+*.bat
 
 # System files
 .DS_Store
